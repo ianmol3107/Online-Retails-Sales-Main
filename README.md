@@ -1,2 +1,50 @@
-# Online-Retails-Sales-Main
-This project covers data cleaning, transformation, querying, and interactive dashboard creation to assist in data-driven decision-making for e-commerce.
+## 🛍️ Online Retail Sales Analysis Summary
+
+This project explores sales trends and customer behavior from an **Online Retail dataset**. It focuses on generating business insights using:
+- 🐍 Python for EDA & preprocessing
+- 📊 Advanced SQL queries for data slicing
+- 📈 Power BI dashboard for dynamic visualization
+
+---
+
+## 📂 Dataset Overview
+
+- Source: Online Retail (UCI / Kaggle)
+- Time Range: 1 year of online sales data
+- Fields include: `InvoiceNo`, `CustomerID`, `Country`, `UnitPrice`, `Quantity`, `InvoiceDate`
+
+---
+
+## 🔍 Analysis Highlights
+
+### 🐍 Python (Pandas, Seaborn, Plotly)
+- Cleaned nulls, duplicates, and negative values
+- Identified **top-selling products**, **seasonal trends**, **cancellations**
+- Performed **RFM Analysis** (Recency, Frequency, Monetary)
+- Visualised sales by country, product category & time
+
+### 🛢️ SQL (Advanced Queries)
+- Used `GROUP BY`, `HAVING`, and `CASE` for conditional logic
+- Created tables to analyse:
+  - 🧾 Monthly Revenue
+  - 📦 Return Rate
+  - 🏷️ Top customers by value
+
+### 📊 Power BI (Interactive Dashboard)
+- Built a report with:
+  - Slicers for Country & Date Range
+  - KPIs for Revenue, Returns, Quantity
+  - Bar & line charts for time series analysis
+  - Customer segmentation with filters
+
+---
+
+## 🧰 Tools & Technologies
+
+| Tool        | Use                                  |
+|-------------|---------------------------------------|
+| Python      | Data cleaning & EDA                  |
+| Pandas, Plotly, Seaborn | Data visualization         |
+| SQL         | Business querying and grouping        |
+| Power BI    | Dashboard creation with DAX formulas  |
+
